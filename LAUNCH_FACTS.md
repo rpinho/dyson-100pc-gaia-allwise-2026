@@ -1,6 +1,7 @@
 # LAUNCH_FACTS.md — Verified Release Facts
 
 **Repository:** `https://github.com/rpinho/dyson-100pc-gaia-allwise-2026`  
+**Zenodo DOI:** `https://doi.org/10.5281/zenodo.25159814` (Concept DOI: `https://doi.org/10.5281/zenodo.25159813`)  
 **Date (UTC):** 2026-12-13  
 **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)  
 **Referee Status:** Independent blind `CLEAN_ROOM` R2 **VERDICT: ACCEPT** (`REFEREE_R2.md`)  

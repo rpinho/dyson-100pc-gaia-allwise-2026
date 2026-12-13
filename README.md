@@ -1,5 +1,7 @@
 # Blind 100 pc FGK Partial Dyson-Sphere Search (Gaia DR3 + AllWISE + 2MASS)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159814.svg)](https://doi.org/10.5281/zenodo.25159814)
+
 A pre-registered, strictly blind, clean-room search for waste-heat mid-infrared excesses from partial Dyson spheres around FGK main-sequence stars within 100 pc (~326 light-years), combining **Gaia DR3**, **AllWISE**, and **2MASS** 10-band photometry (`G, BP, RP, J, H, Ks, W1, W2, W3, W4`).
 
 ## Headline Result
@@ -81,6 +83,10 @@ python -m src.run_unblind
 - `src/` — Data fetch (`fetch_data.py`), physics (`physics.py`), Models A/B/C (`model_a.py`, `model_b.py`, `model_c.py`), swarm controls (`swarm_sim.py`), and unblinding pipeline (`run_unblind.py`).
 - `tests/test_pipeline.py` — Regression suite verifying Poisson UL completeness, 2MASS $K_s$ uncertainty veto, fail-closed SIMBAD handling, and model physics.
 - `results/` — Machine-readable summaries (`unblinded_summary.json`, `swarm_controls.json`, `candidates_vetted.csv`).
+
+## Citation
+
+Pinho, R. (2026). *Blind 100 pc FGK Partial Dyson-Sphere Search (Gaia DR3 + AllWISE + 2MASS)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25159814 (Concept DOI: `10.5281/zenodo.25159813`). See [`CITATION.cff`](CITATION.cff).
 
 ## Authorship & AI-Assistance Disclosure
 
