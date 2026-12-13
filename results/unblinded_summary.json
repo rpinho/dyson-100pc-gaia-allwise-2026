@@ -1,0 +1,257 @@
+{
+  "n_raw_rows": 45377,
+  "n_unique_sources": 45377,
+  "n_fgk_main_sequence": 44080,
+  "n_w3_detected_ms": 44050,
+  "n_w4_detected_ms": 29734,
+  "searchable_denominators": {
+    "n_c1_pass": 28146,
+    "n_c2_pass": 28928,
+    "n_clean_c1_c2": 19989,
+    "n_clean_c1_c2_irsa": 19804,
+    "n_clean_c1_c2_irsa_high_gal_b": 17441,
+    "unadjusted_ul95_on_n_clean": 0.00015126905037133863,
+    "ul95_range_gamma_ge_0p01_T150_600K": [
+      0.00015126905037133863,
+      0.00015357263997090216
+    ],
+    "ul95_range_gamma_eq_0p005_T150_600K": [
+      0.0002951591226757827,
+      0.0004690513189808949
+    ]
+  },
+  "phot_corr_model_b": {
+    "G": 0.84381,
+    "BP": 0.95056,
+    "RP": 0.87373,
+    "J": 0.9431,
+    "H": 1.07904,
+    "Ks": 1.0,
+    "W1": 0.88357,
+    "W2": 0.77203,
+    "W3": 0.7618,
+    "W4": 0.75867
+  },
+  "counts": {
+    "model_a_pass": 150,
+    "model_b_pass": 19,
+    "joint_a_and_b": 18,
+    "c1_astrometric_pass_on_ab": 13,
+    "c2_photometric_pass_on_ab": 1,
+    "joint_a_b_c1_c2": 1,
+    "c3_irsa_pass": 1,
+    "c3_simbad_pass": 0,
+    "final_unvetoed_survivors": 0,
+    "final_unvetoed_high_gal_b": 0
+  },
+  "c3_veto_breakdown": {
+    "irsa_reasons": {
+      "clean": 1
+    },
+    "simbad_categories": {
+      "binary_active(SB*)": 1
+    }
+  },
+  "real_star_completeness_grid": [
+    {
+      "gamma": 0.005,
+      "tshell_k": 150.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 0.9925,
+      "comp_model_b": 0.325,
+      "comp_joint_ab": 0.325,
+      "n_eff": 6436.3,
+      "ul95": 0.0004654432319118111
+    },
+    {
+      "gamma": 0.005,
+      "tshell_k": 200.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.5125,
+      "comp_joint_ab": 0.5125,
+      "n_eff": 10149.5,
+      "ul95": 0.0002951591226757827
+    },
+    {
+      "gamma": 0.005,
+      "tshell_k": 300.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.45,
+      "comp_joint_ab": 0.45,
+      "n_eff": 8911.8,
+      "ul95": 0.0003361534452696413
+    },
+    {
+      "gamma": 0.005,
+      "tshell_k": 500.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.4375,
+      "comp_joint_ab": 0.4375,
+      "n_eff": 8664.2,
+      "ul95": 0.0003457578294202025
+    },
+    {
+      "gamma": 0.005,
+      "tshell_k": 600.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 0.9975,
+      "comp_model_b": 0.3225,
+      "comp_joint_ab": 0.3225,
+      "n_eff": 6386.8,
+      "ul95": 0.0004690513189808949
+    },
+    {
+      "gamma": 0.01,
+      "tshell_k": 150.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.985,
+      "comp_joint_ab": 0.985,
+      "n_eff": 19506.9,
+      "ul95": 0.00015357263997090216
+    },
+    {
+      "gamma": 0.01,
+      "tshell_k": 200.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.985,
+      "comp_joint_ab": 0.985,
+      "n_eff": 19506.9,
+      "ul95": 0.00015357263997090216
+    },
+    {
+      "gamma": 0.01,
+      "tshell_k": 300.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9975,
+      "comp_joint_ab": 0.9975,
+      "n_eff": 19754.5,
+      "ul95": 0.00015164817079833443
+    },
+    {
+      "gamma": 0.01,
+      "tshell_k": 500.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9975,
+      "comp_joint_ab": 0.9975,
+      "n_eff": 19754.5,
+      "ul95": 0.00015164817079833443
+    },
+    {
+      "gamma": 0.01,
+      "tshell_k": 600.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.995,
+      "comp_joint_ab": 0.995,
+      "n_eff": 19705.0,
+      "ul95": 0.00015202919635310414
+    },
+    {
+      "gamma": 0.03,
+      "tshell_k": 150.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.985,
+      "comp_joint_ab": 0.985,
+      "n_eff": 19506.9,
+      "ul95": 0.00015357263997090216
+    },
+    {
+      "gamma": 0.03,
+      "tshell_k": 200.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.985,
+      "comp_joint_ab": 0.985,
+      "n_eff": 19506.9,
+      "ul95": 0.00015357263997090216
+    },
+    {
+      "gamma": 0.03,
+      "tshell_k": 300.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9975,
+      "comp_joint_ab": 0.9975,
+      "n_eff": 19754.5,
+      "ul95": 0.00015164817079833443
+    },
+    {
+      "gamma": 0.03,
+      "tshell_k": 500.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 1.0,
+      "comp_joint_ab": 1.0,
+      "n_eff": 19804.0,
+      "ul95": 0.00015126905037133863
+    },
+    {
+      "gamma": 0.03,
+      "tshell_k": 600.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9975,
+      "comp_joint_ab": 0.9975,
+      "n_eff": 19754.5,
+      "ul95": 0.00015164817079833443
+    },
+    {
+      "gamma": 0.1,
+      "tshell_k": 150.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.985,
+      "comp_joint_ab": 0.985,
+      "n_eff": 19506.9,
+      "ul95": 0.00015357263997090216
+    },
+    {
+      "gamma": 0.1,
+      "tshell_k": 200.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9875,
+      "comp_joint_ab": 0.9875,
+      "n_eff": 19556.5,
+      "ul95": 0.00015318384847730492
+    },
+    {
+      "gamma": 0.1,
+      "tshell_k": 300.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 0.9975,
+      "comp_joint_ab": 0.9975,
+      "n_eff": 19754.5,
+      "ul95": 0.00015164817079833443
+    },
+    {
+      "gamma": 0.1,
+      "tshell_k": 500.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 1.0,
+      "comp_joint_ab": 1.0,
+      "n_eff": 19804.0,
+      "ul95": 0.00015126905037133863
+    },
+    {
+      "gamma": 0.1,
+      "tshell_k": 600.0,
+      "n_real_stars_injected": 400,
+      "comp_model_a": 1.0,
+      "comp_model_b": 1.0,
+      "comp_joint_ab": 1.0,
+      "n_eff": 19804.0,
+      "ul95": 0.00015126905037133863
+    }
+  ]
+}

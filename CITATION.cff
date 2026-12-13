@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Blind 100 pc FGK Partial Dyson-Sphere Search (Gaia DR3 + AllWISE + 2MASS)"
+message: "If you use this code, protocol, or upper-limit table, please cite this release."
+type: dataset
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/dyson-100pc-gaia-allwise-2026"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+keywords:
+  - technosignatures
+  - dyson spheres
+  - mid-infrared excess
+  - Gaia DR3
+  - AllWISE
+  - 2MASS
+  - debris disks
+  - open science
+abstract: >-
+  Pre-registered, blind, clean-room search for partial Dyson spheres around
+  100 pc FGK main-sequence stars using Gaia DR3, AllWISE, and 2MASS photometry.
+  Across 19,804 searchable clean FGK main-sequence stars passing astrometric,
+  photometric, and IRSA PSF/blend gates (out of 44,080 FGK main-sequence stars
+  within 100 pc), zero unvetoed candidates survive (the single joint-model
+  survivor is known pre-MS spectroscopic binary HD 319139 / V4046 Sgr). Real-star
+  injection completeness across 8,000 injections yields 95% Poisson occurrence
+  upper limits of f_Dyson < 1.51-1.54e-4 for covering fraction gamma >= 0.01
+  and shell temperature T_shell in [150, 600] K, and 2.95-4.69e-4 at the
+  gamma = 0.005 threshold boundary.

@@ -1,0 +1,51 @@
+{
+  "seed": 20261213,
+  "n_injections": 2500,
+  "n_injections_detectable_regime": 1567,
+  "injection_recovery": {
+    "all_model_a": 1.0,
+    "all_model_b": 1.0,
+    "all_joint_abc": 1.0,
+    "det_regime_model_a": 1.0,
+    "det_regime_model_b": 1.0,
+    "det_regime_joint_ab": 1.0,
+    "det_regime_joint_abc": 1.0,
+    "median_abs_log10_gamma_err": 0.007023328276800397,
+    "median_abs_tshell_err_k": 3.300651161259566
+  },
+  "null_controls": {
+    "n_total_nulls": 3000,
+    "clean_photosphere_n": 1000,
+    "clean_fpr_model_a": 0.0,
+    "clean_fpr_model_b": 0.0,
+    "clean_fpr_joint_abc": 0.0,
+    "scrambled_n": 1000,
+    "scrambled_fpr_model_a": 0.209,
+    "scrambled_fpr_model_b": 0.002,
+    "scrambled_fpr_joint_abc": 0.002,
+    "unresolved_mdwarf_binary_n": 500,
+    "unresolved_mdwarf_binary_fpr_a": 0.0,
+    "unresolved_mdwarf_binary_fpr_b": 0.0,
+    "unresolved_mdwarf_binary_fpr_abc": 0.0,
+    "artifact_upper_limit_n": 500,
+    "artifact_fpr_a": 0.6,
+    "artifact_fpr_b": 0.6,
+    "artifact_fpr_abc": 0.0
+  },
+  "debris_disk_degeneracy_test": {
+    "n_disks": 200,
+    "disk_joint_abc_trigger_rate": 1.0,
+    "disk_median_chi2_red_h1": 0.40500909519719197
+  },
+  "gates": {
+    "gate_inj_model_a_ge_85pct": true,
+    "gate_inj_model_b_ge_85pct": true,
+    "gate_inj_joint_ab_ge_80pct": true,
+    "gate_param_log_gamma_le_0.20": true,
+    "gate_param_tshell_le_45K": true,
+    "gate_null_clean_fpr_le_0.5pct": true,
+    "gate_null_binary_fpr_le_1.0pct": true,
+    "gate_null_artifact_fpr_eq_0pct": true
+  },
+  "all_gates_passed": true
+}
